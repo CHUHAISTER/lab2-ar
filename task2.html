@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>AR Lab 2 - Task 2</title>
+    <link rel="stylesheet" href="/src/style.css">
+</head>
+
+<body>
+    <div id="app"></div>
+
+
+
+    <div class="task2-controls-wrapper">
+        <button id="toggleControlsBtn" class="task2-toggle-controls">Show Controls</button>
+
+        <div id="controls" class="task2-controls">
+            <div class="task2-button-group">
+
+                <label class="task2-label">
+                    Material
+                    <select id="materialSelect" class="task2-select">
+                        <option value="original">Origin</option>
+                        <option value="gold">Gold</option>
+                        <option value="silver">Silver</option>
+                        <option value="emerald">Emerald</option>
+                        <option value="glass">Glass</option>
+                    </select>
+                </label>
+
+                <div class="task2-label">
+                    Spin
+                    <button id="toggleRotationBtn" class="task2-button">Disable Rotation</button>
+                    <select id="rotationAxis" class="task2-select">
+                        <option value="y">Y</option>
+                        <option value="x">X</option>
+                        <option value="z">Z</option>
+                    </select>
+                </div>
+
+                <div class="task2-label">
+                    Light
+                    <button id="toggleSceneLightBtn" class="task2-button">Scene Light: On</button>
+                    <button id="toggleModelLightBtn" class="task2-button">Model Light: On</button>
+
+                    <label style="font-size: 12px; margin-top: 5px;">Type</label>
+                    <select id="modelLightType" class="task2-select">
+                        <option value="point">Point</option>
+                        <option value="spot">Spot</option>
+                        <option value="directional">Directional</option>
+                    </select>
+                </div>
+
+                <label class="task2-label">
+                    Light Intensity
+                    <input type="range" id="modelLightIntensity" class="task2-range" min="0" max="20" step="0.5"
+                        value="5">
+                </label>
+
+                <label class="task2-label">
+                    Light Color
+                    <input type="color" id="modelLightColor" class="task2-color" value="#ffffff">
+                </label>
+
+
+            </div>
+        </div>
+    </div>
+
+    <script type="module" src="/src/task2.js"></script>
+</body>
+
+</html>
